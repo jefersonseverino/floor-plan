@@ -1,0 +1,5 @@
+A (rodada 0):
+Arrow symbols in P&ID are solid black triangles pointing in direction, attached to lines. Most are equilateral or isosceles triangles with a flat base, aligned with pipe direction. Some have a small horizontal line at the base (e.g., #2, #15). Others are inverted (pointing down, e.g., #6, #8, #10, #12). Some are L-shaped or T-shaped with arrowheads (e.g., #9, #11, #14, #15). All are filled solid black, no outlines. Proportions vary: some are wide, some narrow; some are tall. All indicate flow direction or valve status.
+
+B (best):
+Arrow symbols in P&ID are solid black triangles pointing in direction, attached to lines. Most are equilateral or isosceles triangles with a flat base, aligned with pipe direction. Some have a small horizontal line at the base (e.g., #2, #15). Others are inverted (pointing down, e.g., #6, #8, #10, #12). Some are L-shaped or T-shaped with arrowheads (e.g., #9, #11, #14, #15). All are filled solid black, no outlines. Proportions vary: some are wide, some narrow; some are tall. All indicate flow direction or valve status.

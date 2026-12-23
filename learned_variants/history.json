@@ -1,0 +1,556 @@
+{
+ "valve": [
+  {
+   "round": 0,
+   "variants": [],
+   "coverage": null,
+   "recall": 1.0,
+   "specificity": 0.9,
+   "balanced_acc": 0.95
+  },
+  {
+   "round": 1,
+   "variants": [
+    {
+     "name": "Standard Gate Valve",
+     "description": "Two triangles meeting at a central point, forming a bowtie shape, with a horizontal line passing through the intersection."
+    },
+    {
+     "name": "Butterfly Valve",
+     "description": "A circle with six radial lines meeting at the center, resembling a wheel or propeller, with a vertical line passing through."
+    },
+    {
+     "name": "Check Valve",
+     "description": "Two triangles meeting at a point, with the top triangle filled solid black and the bottom triangle outlined."
+    },
+    {
+     "name": "Actuated Gate Valve",
+     "description": "A standard bowtie gate valve shape with a vertical line extending from the center to a small actuator symbol."
+    },
+    {
+     "name": "Ball Valve",
+     "description": "A bowtie shape with a solid black circle at the center intersection, representing the ball."
+    },
+    {
+     "name": "Gate Valve",
+     "description": "Two triangles meeting at a point, forming a bowtie shape, with no central line or additional markings."
+    },
+    {
+     "name": "Globe Valve",
+     "description": "A circle with horizontal lines extending from the top and bottom, intersecting the vertical pipe line."
+    },
+    {
+     "name": "Angle Valve",
+     "description": "A bowtie shape with a short line extending from the center at a 45-degree angle."
+    },
+    {
+     "name": "Actuated Globe Valve",
+     "description": "A globe valve shape (circle with horizontal lines) with a vertical line extending from the top to an actuator."
+    }
+   ],
+   "coverage": null,
+   "new": 9,
+   "recall": 0.55,
+   "specificity": 1.0,
+   "balanced_acc": 0.775
+  },
+  {
+   "round": 2,
+   "variants": [
+    {
+     "name": "Standard Gate Valve",
+     "description": "Two triangles meeting at a central point, forming a bowtie shape, with a horizontal line passing through the intersection."
+    },
+    {
+     "name": "Butterfly Valve",
+     "description": "A circle with six radial lines meeting at the center, resembling a wheel or propeller, with a vertical line passing through."
+    },
+    {
+     "name": "Check Valve",
+     "description": "Two triangles meeting at a point, with the top triangle filled solid black and the bottom triangle outlined."
+    },
+    {
+     "name": "Actuated Gate Valve",
+     "description": "A standard bowtie gate valve shape with a vertical line extending from the center to a small actuator symbol."
+    },
+    {
+     "name": "Ball Valve",
+     "description": "A bowtie shape with a solid black circle at the center intersection, representing the ball."
+    },
+    {
+     "name": "Gate Valve",
+     "description": "Two triangles meeting at a point, forming a bowtie shape, with no central line or additional markings."
+    },
+    {
+     "name": "Globe Valve",
+     "description": "A circle with horizontal lines extending from the top and bottom, intersecting the vertical pipe line."
+    },
+    {
+     "name": "Angle Valve",
+     "description": "A bowtie shape with a short line extending from the center at a 45-degree angle."
+    },
+    {
+     "name": "Actuated Globe Valve",
+     "description": "A globe valve shape (circle with horizontal lines) with a vertical line extending from the top to an actuator."
+    },
+    {
+     "name": "Actuated Check Valve",
+     "description": "Two triangles meeting at a point forming a bowtie, with the top triangle filled solid black and the bottom outlined, plus a vertical line extending downward from the center to a small actuator symbol."
+    },
+    {
+     "name": "Solid Circle Valve",
+     "description": "A solid black circle centered on a horizontal line, with short vertical lines extending from the top and bottom of the circle, intersecting the horizontal line."
+    }
+   ],
+   "coverage": 0.875,
+   "new": 2,
+   "recall": 0.55,
+   "specificity": 1.0,
+   "balanced_acc": 0.775
+  },
+  {
+   "round": 3,
+   "variants": [
+    {
+     "name": "Standard Gate Valve",
+     "description": "Two triangles meeting at a central point, forming a bowtie shape, with a horizontal line passing through the intersection."
+    },
+    {
+     "name": "Butterfly Valve",
+     "description": "A circle with six radial lines meeting at the center, resembling a wheel or propeller, with a vertical line passing through."
+    },
+    {
+     "name": "Check Valve",
+     "description": "Two triangles meeting at a point, with the top triangle filled solid black and the bottom triangle outlined."
+    },
+    {
+     "name": "Actuated Gate Valve",
+     "description": "A standard bowtie gate valve shape with a vertical line extending from the center to a small actuator symbol."
+    },
+    {
+     "name": "Ball Valve",
+     "description": "A bowtie shape with a solid black circle at the center intersection, representing the ball."
+    },
+    {
+     "name": "Gate Valve",
+     "description": "Two triangles meeting at a point, forming a bowtie shape, with no central line or additional markings."
+    },
+    {
+     "name": "Globe Valve",
+     "description": "A circle with horizontal lines extending from the top and bottom, intersecting the vertical pipe line."
+    },
+    {
+     "name": "Angle Valve",
+     "description": "A bowtie shape with a short line extending from the center at a 45-degree angle."
+    },
+    {
+     "name": "Actuated Globe Valve",
+     "description": "A globe valve shape (circle with horizontal lines) with a vertical line extending from the top to an actuator."
+    },
+    {
+     "name": "Actuated Check Valve",
+     "description": "Two triangles meeting at a point forming a bowtie, with the top triangle filled solid black and the bottom outlined, plus a vertical line extending downward from the center to a small actuator symbol."
+    },
+    {
+     "name": "Solid Circle Valve",
+     "description": "A solid black circle centered on a horizontal line, with short vertical lines extending from the top and bottom of the circle, intersecting the horizontal line."
+    }
+   ],
+   "coverage": 0.9375,
+   "new": 0,
+   "recall": 0.55,
+   "specificity": 1.0,
+   "balanced_acc": 0.775
+  },
+  {
+   "round": 4,
+   "variants": [
+    {
+     "name": "Standard Gate Valve",
+     "description": "Two triangles meeting at a central point, forming a bowtie shape, with a horizontal line passing through the intersection."
+    },
+    {
+     "name": "Butterfly Valve",
+     "description": "A circle with six radial lines meeting at the center, resembling a wheel or propeller, with a vertical line passing through."
+    },
+    {
+     "name": "Check Valve",
+     "description": "Two triangles meeting at a point, with the top triangle filled solid black and the bottom triangle outlined."
+    },
+    {
+     "name": "Actuated Gate Valve",
+     "description": "A standard bowtie gate valve shape with a vertical line extending from the center to a small actuator symbol."
+    },
+    {
+     "name": "Ball Valve",
+     "description": "A bowtie shape with a solid black circle at the center intersection, representing the ball."
+    },
+    {
+     "name": "Gate Valve",
+     "description": "Two triangles meeting at a point, forming a bowtie shape, with no central line or additional markings."
+    },
+    {
+     "name": "Globe Valve",
+     "description": "A circle with horizontal lines extending from the top and bottom, intersecting the vertical pipe line."
+    },
+    {
+     "name": "Angle Valve",
+     "description": "A bowtie shape with a short line extending from the center at a 45-degree angle."
+    },
+    {
+     "name": "Actuated Globe Valve",
+     "description": "A globe valve shape (circle with horizontal lines) with a vertical line extending from the top to an actuator."
+    },
+    {
+     "name": "Actuated Check Valve",
+     "description": "Two triangles meeting at a point forming a bowtie, with the top triangle filled solid black and the bottom outlined, plus a vertical line extending downward from the center to a small actuator symbol."
+    },
+    {
+     "name": "Solid Circle Valve",
+     "description": "A solid black circle centered on a horizontal line, with short vertical lines extending from the top and bottom of the circle, intersecting the horizontal line."
+    }
+   ],
+   "coverage": 0.9375,
+   "new": 0,
+   "recall": 0.55,
+   "specificity": 1.0,
+   "balanced_acc": 0.775
+  }
+ ],
+ "instrumentation": [
+  {
+   "round": 0,
+   "variants": [],
+   "coverage": null,
+   "recall": 0.95,
+   "specificity": 0.85,
+   "balanced_acc": 0.8999999999999999
+  },
+  {
+   "round": 1,
+   "variants": [
+    {
+     "name": "Square",
+     "description": "A simple, unfilled square with a thick black border. A single straight line connects to the center of the top and bottom edges."
+    },
+    {
+     "name": "Circle",
+     "description": "A simple, unfilled circle with a thick black border. A single straight line connects to the center of the top and bottom edges."
+    },
+    {
+     "name": "Circle in Square",
+     "description": "A circle with a thick black border, perfectly inscribed within a square of the same border thickness. A line connects to the top and bottom."
+    }
+   ],
+   "coverage": null,
+   "new": 3,
+   "recall": 0.3,
+   "specificity": 1.0,
+   "balanced_acc": 0.65
+  },
+  {
+   "round": 2,
+   "variants": [
+    {
+     "name": "Square",
+     "description": "A simple, unfilled square with a thick black border. A single straight line connects to the center of the top and bottom edges."
+    },
+    {
+     "name": "Circle",
+     "description": "A simple, unfilled circle with a thick black border. A single straight line connects to the center of the top and bottom edges."
+    },
+    {
+     "name": "Circle in Square",
+     "description": "A circle with a thick black border, perfectly inscribed within a square of the same border thickness. A line connects to the top and bottom."
+    }
+   ],
+   "coverage": 1.0,
+   "new": 0,
+   "recall": 0.3,
+   "specificity": 1.0,
+   "balanced_acc": 0.65
+  },
+  {
+   "round": 3,
+   "variants": [
+    {
+     "name": "Square",
+     "description": "A simple, unfilled square with a thick black border. A single straight line connects to the center of the top and bottom edges."
+    },
+    {
+     "name": "Circle",
+     "description": "A simple, unfilled circle with a thick black border. A single straight line connects to the center of the top and bottom edges."
+    },
+    {
+     "name": "Circle in Square",
+     "description": "A circle with a thick black border, perfectly inscribed within a square of the same border thickness. A line connects to the top and bottom."
+    }
+   ],
+   "coverage": 1.0,
+   "new": 0,
+   "recall": 0.3,
+   "specificity": 1.0,
+   "balanced_acc": 0.65
+  }
+ ],
+ "general": [
+  {
+   "round": 0,
+   "variants": [],
+   "coverage": null,
+   "recall": 0.0,
+   "specificity": 1.0,
+   "balanced_acc": 0.5
+  },
+  {
+   "round": 1,
+   "variants": [
+    {
+     "name": "Vertical parallel lines",
+     "description": "Two vertical parallel lines of equal length, with a horizontal line crossing both at their midpoint."
+    },
+    {
+     "name": "Vertical parallel lines, right stub",
+     "description": "Two vertical parallel lines of equal length, with a horizontal line extending only from the right line."
+    },
+    {
+     "name": "Vertical trapezoid",
+     "description": "A trapezoid oriented vertically (narrow top, wide bottom) with vertical lines entering the top and bottom midpoints."
+    },
+    {
+     "name": "Horizontal double line with circle pair",
+     "description": "A horizontal double line (two parallel lines) with a vertical line crossing it, ending in a filled circle next to an open circle."
+    },
+    {
+     "name": "Vertical line with two horizontal bars",
+     "description": "A vertical line with two horizontal bars crossing it, the upper bar being shorter than the lower bar."
+    },
+    {
+     "name": "Horizontal trapezoid",
+     "description": "A trapezoid oriented horizontally (narrow left, wide right) with horizontal lines entering the left and right midpoints."
+    },
+    {
+     "name": "Horizontal line with triangle",
+     "description": "A horizontal line with a triangle (pointing left) attached, the line passing through the triangle's base."
+    },
+    {
+     "name": "Vertical rectangle with zigzag",
+     "description": "A vertical rectangle containing a zigzag line, with a horizontal line passing through the rectangle's center."
+    }
+   ],
+   "coverage": null,
+   "new": 8,
+   "recall": 0.2,
+   "specificity": 1.0,
+   "balanced_acc": 0.6
+  },
+  {
+   "round": 2,
+   "variants": [
+    {
+     "name": "Vertical parallel lines",
+     "description": "Two vertical parallel lines of equal length, with a horizontal line crossing both at their midpoint."
+    },
+    {
+     "name": "Vertical parallel lines, right stub",
+     "description": "Two vertical parallel lines of equal length, with a horizontal line extending only from the right line."
+    },
+    {
+     "name": "Vertical trapezoid",
+     "description": "A trapezoid oriented vertically (narrow top, wide bottom) with vertical lines entering the top and bottom midpoints."
+    },
+    {
+     "name": "Horizontal double line with circle pair",
+     "description": "A horizontal double line (two parallel lines) with a vertical line crossing it, ending in a filled circle next to an open circle."
+    },
+    {
+     "name": "Vertical line with two horizontal bars",
+     "description": "A vertical line with two horizontal bars crossing it, the upper bar being shorter than the lower bar."
+    },
+    {
+     "name": "Horizontal trapezoid",
+     "description": "A trapezoid oriented horizontally (narrow left, wide right) with horizontal lines entering the left and right midpoints."
+    },
+    {
+     "name": "Horizontal line with triangle",
+     "description": "A horizontal line with a triangle (pointing left) attached, the line passing through the triangle's base."
+    },
+    {
+     "name": "Vertical rectangle with zigzag",
+     "description": "A vertical rectangle containing a zigzag line, with a horizontal line passing through the rectangle's center."
+    }
+   ],
+   "coverage": 0.9375,
+   "new": 0,
+   "recall": 0.2,
+   "specificity": 1.0,
+   "balanced_acc": 0.6
+  },
+  {
+   "round": 3,
+   "variants": [
+    {
+     "name": "Vertical parallel lines",
+     "description": "Two vertical parallel lines of equal length, with a horizontal line crossing both at their midpoint."
+    },
+    {
+     "name": "Vertical parallel lines, right stub",
+     "description": "Two vertical parallel lines of equal length, with a horizontal line extending only from the right line."
+    },
+    {
+     "name": "Vertical trapezoid",
+     "description": "A trapezoid oriented vertically (narrow top, wide bottom) with vertical lines entering the top and bottom midpoints."
+    },
+    {
+     "name": "Horizontal double line with circle pair",
+     "description": "A horizontal double line (two parallel lines) with a vertical line crossing it, ending in a filled circle next to an open circle."
+    },
+    {
+     "name": "Vertical line with two horizontal bars",
+     "description": "A vertical line with two horizontal bars crossing it, the upper bar being shorter than the lower bar."
+    },
+    {
+     "name": "Horizontal trapezoid",
+     "description": "A trapezoid oriented horizontally (narrow left, wide right) with horizontal lines entering the left and right midpoints."
+    },
+    {
+     "name": "Horizontal line with triangle",
+     "description": "A horizontal line with a triangle (pointing left) attached, the line passing through the triangle's base."
+    },
+    {
+     "name": "Vertical rectangle with zigzag",
+     "description": "A vertical rectangle containing a zigzag line, with a horizontal line passing through the rectangle's center."
+    }
+   ],
+   "coverage": 1.0,
+   "new": 0,
+   "recall": 0.2,
+   "specificity": 1.0,
+   "balanced_acc": 0.6
+  }
+ ],
+ "arrow": [
+  {
+   "round": 0,
+   "variants": [],
+   "coverage": null,
+   "recall": 0.35,
+   "specificity": 0.9,
+   "balanced_acc": 0.625
+  },
+  {
+   "round": 1,
+   "variants": [
+    {
+     "name": "Horizontal Right Arrow",
+     "description": "A solid black triangle pointing right, centered on a horizontal line."
+    },
+    {
+     "name": "Vertical Down Arrow",
+     "description": "A solid black triangle pointing down, centered on a vertical line."
+    },
+    {
+     "name": "Vertical Up Arrow",
+     "description": "A solid black triangle pointing up, centered on a vertical line."
+    },
+    {
+     "name": "Horizontal Left Arrow",
+     "description": "A solid black triangle pointing left, centered on a horizontal line."
+    },
+    {
+     "name": "T-Shape Up Arrow",
+     "description": "A solid black triangle pointing up, with its base touching a horizontal line."
+    },
+    {
+     "name": "T-Shape Down Arrow",
+     "description": "A solid black triangle pointing down, with its base touching a horizontal line."
+    },
+    {
+     "name": "Diagonal Arrow",
+     "description": "A solid black triangle pointing diagonally, attached to a diagonal line."
+    }
+   ],
+   "coverage": null,
+   "new": 7,
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_acc": 1.0
+  },
+  {
+   "round": 2,
+   "variants": [
+    {
+     "name": "Horizontal Right Arrow",
+     "description": "A solid black triangle pointing right, centered on a horizontal line."
+    },
+    {
+     "name": "Vertical Down Arrow",
+     "description": "A solid black triangle pointing down, centered on a vertical line."
+    },
+    {
+     "name": "Vertical Up Arrow",
+     "description": "A solid black triangle pointing up, centered on a vertical line."
+    },
+    {
+     "name": "Horizontal Left Arrow",
+     "description": "A solid black triangle pointing left, centered on a horizontal line."
+    },
+    {
+     "name": "T-Shape Up Arrow",
+     "description": "A solid black triangle pointing up, with its base touching a horizontal line."
+    },
+    {
+     "name": "T-Shape Down Arrow",
+     "description": "A solid black triangle pointing down, with its base touching a horizontal line."
+    },
+    {
+     "name": "Diagonal Arrow",
+     "description": "A solid black triangle pointing diagonally, attached to a diagonal line."
+    }
+   ],
+   "coverage": 1.0,
+   "new": 0,
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_acc": 1.0
+  },
+  {
+   "round": 3,
+   "variants": [
+    {
+     "name": "Horizontal Right Arrow",
+     "description": "A solid black triangle pointing right, centered on a horizontal line."
+    },
+    {
+     "name": "Vertical Down Arrow",
+     "description": "A solid black triangle pointing down, centered on a vertical line."
+    },
+    {
+     "name": "Vertical Up Arrow",
+     "description": "A solid black triangle pointing up, centered on a vertical line."
+    },
+    {
+     "name": "Horizontal Left Arrow",
+     "description": "A solid black triangle pointing left, centered on a horizontal line."
+    },
+    {
+     "name": "T-Shape Up Arrow",
+     "description": "A solid black triangle pointing up, with its base touching a horizontal line."
+    },
+    {
+     "name": "T-Shape Down Arrow",
+     "description": "A solid black triangle pointing down, with its base touching a horizontal line."
+    },
+    {
+     "name": "Diagonal Arrow",
+     "description": "A solid black triangle pointing diagonally, attached to a diagonal line."
+    }
+   ],
+   "coverage": 1.0,
+   "new": 0,
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_acc": 1.0
+  }
+ ]
+}

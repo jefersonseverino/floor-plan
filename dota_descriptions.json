@@ -1,0 +1,17 @@
+{
+ "plane": "an airplane seen from above: a long narrow fuselage with two wings crossing it and a smaller tail, usually white or grey, often parked on tarmac",
+ "ship": "a boat or ship seen from above, on water or at a dock: an elongated hull with a pointed bow, sometimes with a wake behind it",
+ "small-vehicle": "a car or small van seen from above: a small rectangular shape on a road or in a parking lot",
+ "large-vehicle": "a truck, bus or trailer seen from above: a long rectangular shape on a road, much longer than a car",
+ "storage-tank": "a cylindrical storage tank seen from above: a round, usually white or light-colored circle, often in groups",
+ "baseball-diamond": "a baseball field seen from above: a fan-shaped grass field with a brown dirt diamond-shaped infield at one corner",
+ "tennis-court": "a tennis court seen from above: a flat rectangle, usually green, blue or red, with white boundary lines and a net across the middle, often several side by side",
+ "basketball-court": "a basketball court seen from above: a flat rectangle with painted lines, a center circle and a curved three-point line at each end",
+ "ground-track-field": "an athletics stadium seen from above: an oval running track, often red, around a green rectangular field",
+ "harbor": "a harbor seen from above: piers, docks or jetties extending from the shore into the water, where boats are moored",
+ "bridge": "a bridge seen from above: a road or railway crossing over water or another road, a narrow straight strip connecting two sides",
+ "helicopter": "a helicopter seen from above: a small body with long thin rotor blades in a cross or star shape and a narrow tail boom",
+ "roundabout": "a roundabout seen from above: a circular road junction with a round island in the center and roads joining it",
+ "soccer-ball-field": "a soccer field seen from above: a large green rectangle with white lines, a center circle and a goal area at each end",
+ "swimming-pool": "a swimming pool seen from above: a small rectangle or rounded shape of bright blue water, often next to a house"
+}

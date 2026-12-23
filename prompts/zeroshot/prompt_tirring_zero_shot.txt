@@ -1,0 +1,5 @@
+Now analyze this plan: <__media__>
+Find all objects of the following type in this floor plan: a turret milling machine (A 2D mechanical engineering schematic showing a central rectangular block, a vertical guide slot, an angled connecting arm link attached to a circular joint, and dashed motion lines). 
+Return all bounding boxes in a list in the format: [{"label": "object", "bbox": [x1, y1, x2, y2], "confidence": c}, ...]
+Coordinates must be integers from 0 to 1000, where (0,0) is the top-left corner and (1000,1000) is the bottom-right corner. 
+Return JSON only, also indicate the confidence that you have on your prediction. without ```json ``` mark, ONLY THE JSON, inside an array [] if there are multiple objects.

@@ -1,0 +1,5 @@
+A (rodada 0):
+A "inlet/outlet" symbol is a rectangle with a right-pointing arrowhead on its right side, indicating flow direction. The rectangle has a solid black border, no fill, and is proportioned to be roughly 2:1 (width:height). Variants include: 1) a simple rectangle with arrowhead; 2) a rectangle with arrowhead and a small horizontal line extending left from the left side (for inlet indication); 3) a rectangle with arrowhead and a small vertical line extending up from the top (for outlet indication). All variants share the same border, fill, and proportions.
+
+B (best):
+A "inlet/outlet" symbol is a rectangle with a right-pointing arrowhead on its right side, indicating flow direction. The rectangle has a solid black border, no fill, and is proportioned to be roughly 2:1 (width:height). Variants include: 1) a simple rectangle with arrowhead; 2) a rectangle with arrowhead and a small horizontal line extending left from the left side (for inlet indication); 3) a rectangle with arrowhead and a small vertical line extending up from the top (for outlet indication). All variants share the same border, fill, and proportions.

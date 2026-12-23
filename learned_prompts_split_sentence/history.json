@@ -1,0 +1,212 @@
+{
+ "valve": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.9,
+   "specificity": 0.95,
+   "balanced_acc": 0.925
+  },
+  {
+   "round": 1,
+   "description": "A valve symbol is a graphical representation of a flow control device, typically depicted as a bowtie shape, circle, or other geometric form with lines extending from its sides to indicate the pipe connections it regulates.",
+   "recall": 0.8,
+   "specificity": 0.95,
+   "balanced_acc": 0.875
+  },
+  {
+   "round": 2,
+   "description": "A valve symbol is a graphical representation of a flow control device, typically depicted as a bowtie, circle, or other geometric form, often with internal details or actuator lines, connected to pipes to indicate the flow it regulates.",
+   "recall": 0.85,
+   "specificity": 0.95,
+   "balanced_acc": 0.8999999999999999
+  },
+  {
+   "round": 3,
+   "description": "A valve symbol is a graphical representation of a flow control device, typically depicted as a bowtie, circle, or other geometric form, often with internal details, actuator lines, or fill patterns, connected to pipes to indicate the flow it regulates.",
+   "recall": 0.9,
+   "specificity": 0.95,
+   "balanced_acc": 0.925
+  }
+ ],
+ "instrumentation": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.95,
+   "specificity": 0.6,
+   "balanced_acc": 0.7749999999999999
+  },
+  {
+   "round": 1,
+   "description": "An instrumentation symbol is a geometric shape, typically a circle or square, often containing a horizontal line and alphanumeric text, used to represent a specific measurement, control, or monitoring device within a process system.",
+   "recall": 0.8,
+   "specificity": 0.95,
+   "balanced_acc": 0.875
+  },
+  {
+   "round": 2,
+   "description": "An instrumentation symbol is a geometric shape, typically a circle or square, containing alphanumeric text and often a horizontal line, used to represent a specific measurement, control, or monitoring device within a process system.",
+   "recall": 0.8,
+   "specificity": 0.9,
+   "balanced_acc": 0.8500000000000001
+  },
+  {
+   "round": 3,
+   "description": "An instrumentation symbol is a geometric shape, typically a circle or square, sometimes with a circle inside a square, containing alphanumeric text and often a horizontal line, used to represent a specific measurement, control, or monitoring device within a process system.",
+   "recall": 0.95,
+   "specificity": 0.95,
+   "balanced_acc": 0.95
+  }
+ ],
+ "general": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.0,
+   "specificity": 1.0,
+   "balanced_acc": 0.5
+  },
+  {
+   "round": 1,
+   "description": "A \"general\" symbol is a miscellaneous graphical representation used in P&IDs for various equipment or connections, characterized by diverse shapes like trapezoids, circles, or lines that do not fit into specific functional categories.",
+   "recall": 0.0,
+   "specificity": 1.0,
+   "balanced_acc": 0.5
+  },
+  {
+   "round": 2,
+   "description": "A \"general\" symbol is a miscellaneous graphical representation used in P&IDs for various equipment or connections, characterized by diverse shapes like trapezoids, circles, or lines that do not fit into specific functional categories.",
+   "recall": 0.0,
+   "specificity": 1.0,
+   "balanced_acc": 0.5
+  },
+  {
+   "round": 3,
+   "description": "A \"general\" symbol is a miscellaneous graphical representation used in P&IDs for various equipment or connections, characterized by diverse shapes like trapezoids, circles, or lines that do not fit into specific functional categories.",
+   "recall": 0.0,
+   "specificity": 1.0,
+   "balanced_acc": 0.5
+  }
+ ],
+ "arrow": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.2,
+   "specificity": 0.85,
+   "balanced_acc": 0.525
+  },
+  {
+   "round": 1,
+   "description": "An arrow symbol is a solid triangular shape attached to a line, indicating the direction of flow or signal transmission, with the triangle's point facing the direction of movement and its base perpendicular to the line.",
+   "recall": 0.45,
+   "specificity": 1.0,
+   "balanced_acc": 0.725
+  },
+  {
+   "round": 2,
+   "description": "An arrow symbol is a solid triangular shape attached to a line, indicating the direction of flow or signal transmission, with the triangle's point facing the direction of movement and its base perpendicular to the line.",
+   "recall": 0.45,
+   "specificity": 1.0,
+   "balanced_acc": 0.725
+  },
+  {
+   "round": 3,
+   "description": "An arrow symbol is a solid triangular shape attached to a line, indicating the direction of flow or signal transmission, with the triangle's point facing the direction of movement and its base perpendicular to the line.",
+   "recall": 0.45,
+   "specificity": 1.0,
+   "balanced_acc": 0.725
+  }
+ ],
+ "inlet/outlet": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.45,
+   "specificity": 1.0,
+   "balanced_acc": 0.725
+  },
+  {
+   "round": 1,
+   "description": "An inlet/outlet symbol is a vertical line, often accompanied by a bracket or arrow, that marks the boundary of a system or drawing sheet to indicate where a process line enters or exits the depicted area.",
+   "recall": 0.05,
+   "specificity": 1.0,
+   "balanced_acc": 0.525
+  },
+  {
+   "round": 2,
+   "description": "An inlet/outlet symbol is a vertical line, often accompanied by a bracket, arrow, or alphanumeric tag, that marks the boundary of a system or drawing sheet to indicate where a process line enters or exits the depicted area.",
+   "recall": 0.05,
+   "specificity": 1.0,
+   "balanced_acc": 0.525
+  },
+  {
+   "round": 3,
+   "description": "An inlet/outlet symbol is a vertical line, often accompanied by a bracket, arrow, alphanumeric tag, or size designation, that marks the boundary of a system or drawing sheet to indicate where a process line enters or exits the depicted area.",
+   "recall": 0.05,
+   "specificity": 0.9,
+   "balanced_acc": 0.47500000000000003
+  }
+ ],
+ "pump": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.2,
+   "specificity": 1.0,
+   "balanced_acc": 0.6
+  },
+  {
+   "round": 1,
+   "description": "A pump symbol is a circle containing a specific internal shape, such as a triangle, wave, or star, often with lines extending from the sides or top to indicate flow direction and drive type.",
+   "recall": 0.0,
+   "specificity": 1.0,
+   "balanced_acc": 0.5
+  },
+  {
+   "round": 2,
+   "description": "A pump symbol is a circle or oval containing a specific internal shape, such as a triangle, wave, star, or smaller circle, often with lines extending from the sides or top to indicate flow direction and drive type.",
+   "recall": 0.0,
+   "specificity": 1.0,
+   "balanced_acc": 0.5
+  },
+  {
+   "round": 3,
+   "description": "A pump symbol is a circle or oval containing a specific internal shape, such as a triangle, wave, star, smaller circle, or straight line, often with lines extending from the sides or top to indicate flow direction and drive type.",
+   "recall": 0.0,
+   "specificity": 1.0,
+   "balanced_acc": 0.5
+  }
+ ],
+ "tank": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.45,
+   "specificity": 0.95,
+   "balanced_acc": 0.7
+  },
+  {
+   "round": 1,
+   "description": "A tank symbol is a closed vessel shape, typically circular or rectangular, used to store fluids or gases, characterized by connection lines for piping and instrumentation, often with internal details indicating levels or compartments.",
+   "recall": 0.15,
+   "specificity": 1.0,
+   "balanced_acc": 0.575
+  },
+  {
+   "round": 2,
+   "description": "A tank symbol is a closed vessel shape, typically circular, rectangular, or with a conical bottom, used to store fluids or gases, characterized by connection lines for piping and instrumentation, often with internal details indicating levels, compartments, or internal components.",
+   "recall": 0.2,
+   "specificity": 1.0,
+   "balanced_acc": 0.6
+  },
+  {
+   "round": 3,
+   "description": "A tank symbol is a closed vessel shape, typically circular, rectangular, or with conical or flat ends, used to store fluids or gases, characterized by connection lines for piping and instrumentation, often with internal details indicating levels, compartments, or internal components.",
+   "recall": 0.15,
+   "specificity": 1.0,
+   "balanced_acc": 0.575
+  }
+ ]
+}

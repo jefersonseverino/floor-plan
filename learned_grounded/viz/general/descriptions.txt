@@ -1,0 +1,23 @@
+A (rodada 0):
+The "general" class contains several distinct variants:
+
+1.  **Flange/Connection:** Two parallel vertical lines intersecting a horizontal line.
+2.  **Valve:** A vertical line intersecting a horizontal line, with a solid black circle and an open circle stacked vertically above the intersection.
+3.  **Instrument/Device:** A square or trapezoidal box containing a zig-zag line, or a simple trapezoid, connected to a vertical line.
+4.  **Check Valve:** A triangle pointing in the direction of flow, with a vertical line at its base, connected to a horizontal line.
+5.  **Sensor/Probe:** A vertical line with a solid black circle and an open circle stacked vertically, connected to a horizontal line.
+6.  **Insulation:** A vertical line with a rectangular box containing a dashed line, connected to a horizontal line.
+7.  **Orifice/Restriction:** A vertical line with a horizontal line and a small circle, connected to a horizontal line.
+8.  **Instrument Box:** A square or trapezoidal box containing a circle with an 'X' or two circles, connected to a horizontal line.
+9.  **Insulation (Horizontal):** A horizontal line with a rectangular box containing a dashed line, labeled with temperature.
+
+B (best):
+Two parallel vertical lines crossed by a horizontal line.  
+Vertical line with stacked solid and open circles atop horizontal.  
+Square or trapezoid with zigzag line attached to vertical line.  
+Triangle pointing right, base on vertical line, connected to horizontal.  
+Vertical line with stacked solid and open circles, connected to horizontal.  
+Vertical line with rectangular box containing dashed line, connected to horizontal.  
+Vertical line with horizontal line and small circle, connected to horizontal.  
+Square or trapezoid with circle containing X or two circles, connected to horizontal.  
+Horizontal line with rectangular box containing dashed line.

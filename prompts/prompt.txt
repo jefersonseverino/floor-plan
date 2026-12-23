@@ -1,0 +1,7 @@
+Example: <__media__>
+The compressor with the shape of a rectangular fixture inside an elongated oval is annotated in this image, use the object shape and format as reference.
+
+Now analyze this plan: <__media__>
+Find all the compressors in this plan, its object with the shape of a rectangular fixture inside an elongated oval inside one of the rooms in the map. Return all bounding boxes in the format: {"label": "object", "bbox": [x1, y1, x2, y2], "confidence": c}
+Coordinates must be integers from 0 to 1000, where (0,0) is the top-left corner and (1000,1000) is the bottom-right corner. Return JSON only, also indicate the confidence that you have on your prediction.
+0

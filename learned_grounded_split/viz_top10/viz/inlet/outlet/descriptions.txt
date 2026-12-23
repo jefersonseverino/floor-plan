@@ -1,0 +1,5 @@
+A (rodada 0):
+A "inlet/outlet" symbol is a rectangle with a right-pointing arrowhead on its right side, forming a trapezoid-like shape. The rectangle is typically outlined with a thin black line, filled with white, and has no internal markings or shading. The arrowhead is solid, triangular, and aligned with the rectangle’s right edge. Variants include: (1) a simple rectangle with arrowhead; (2) a rectangle with a small horizontal line extending left from the left side (for inlet/outlet with associated line); (3) a rectangle with a small vertical line extending up from the top (for vertical piping). All variants maintain the same basic trapezoidal outline and arrowhead direction.
+
+B (best):
+A trapezoid symbol: rectangle with right-pointing triangular arrowhead on its right edge. Thin black outline, white fill. Variants: (1) plain rectangle + arrowhead; (2) rectangle + small horizontal line left; (3) rectangle + small vertical line up. Arrowhead is solid, aligned with right edge. Symbol always touches the pipe or line it represents, with arrowhead pointing away from the symbol. All variants maintain the trapezoidal outline and arrowhead direction.

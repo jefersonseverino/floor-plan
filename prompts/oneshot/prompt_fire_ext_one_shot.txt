@@ -1,0 +1,6 @@
+Example: <__media__>
+The fire extintors have bounding boxes in the image.
+
+Now analyze this plan: <__media__>
+Find all fire extintors in this plan. Return all bounding boxes exactly in the following format: {"label": "object", "bbox": [x1, y1, x2, y2], "confidence": c}
+Coordinates must be integers from 0 to 1000, where (0,0) is the top-left corner and (1000,1000) is the bottom-right corner. Return JSON only, also indicate the confidence that you have on your prediction.  wihout ```json ``` mark in the response, ONLY THE JSON, inside an array [] if there are multiple objects.

@@ -1,0 +1,122 @@
+{
+ "arrow": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.35,
+   "specificity": 0.9,
+   "balanced_acc": 0.625
+  },
+  {
+   "round": 1,
+   "description": "The \"arrow\" symbol consists of a solid black triangular head attached to a straight line (the shaft). The triangle is filled solid black, while the shaft is a thin black line. The head is typically wider than the shaft's thickness.\n\nThere are two main orientation variants:\n1.  **Horizontal:** The shaft is a horizontal line, and the triangular head points either left or right.\n2.  **Vertical:** The shaft is a vertical line, and the triangular head points either up or down.\n\nSome variants feature a short, stubby shaft, while others have a longer line extending from the base of the triangle. The triangle's base is perpendicular to the shaft, and its tip points in the direction of flow.",
+   "recall": 0.85,
+   "specificity": 1.0,
+   "balanced_acc": 0.925
+  },
+  {
+   "round": 2,
+   "description": "The \"arrow\" symbol consists of a solid black triangular head attached to a straight line (the shaft). The triangle is filled solid black, while the shaft is a thin black line. The head is typically wider than the shaft's thickness.\n\nThere are two main orientation variants:\n1. **Horizontal:** The shaft is a horizontal line, and the triangular head points either left or right.\n2. **Vertical:** The shaft is a vertical line, and the triangular head points either up or down.\n\nSome variants feature a short, stubby shaft, while others have a longer line extending from the base of the triangle. The triangle's base is perpendicular to the shaft, and its tip points in the direction of flow. In some examples, the shaft line passes continuously through the center of the triangle, while in others it terminates at the triangle's base.",
+   "recall": 0.8,
+   "specificity": 0.95,
+   "balanced_acc": 0.875
+  },
+  {
+   "round": 3,
+   "description": "The \"arrow\" symbol consists of a solid black triangular head attached to a straight line (the shaft). The triangle is filled solid black, while the shaft is a thin black line. The head is typically wider than the shaft's thickness.\n\nThere are two main orientation variants:\n1. **Horizontal:** The shaft is a horizontal line, and the triangular head points either left or right.\n2. **Vertical:** The shaft is a vertical line, and the triangular head points either up or down.\n\nSome variants feature a short, stubby shaft, while others have a longer line extending from the base of the triangle. The triangle's base is perpendicular to the shaft, and its tip points in the direction of flow. In some examples, the shaft line passes continuously through the center of the triangle, while in others it terminates at the triangle's base.\n\nNew variants include:\n- **L-shaped:** The shaft bends at a right angle, with the arrowhead pointing along one segment.\n- **T-shaped:** The shaft intersects a perpendicular line at the base of the triangle.\n- **Stepped:** The triangle has a jagged or stepped edge instead of smooth sides.",
+   "recall": 0.85,
+   "specificity": 1.0,
+   "balanced_acc": 0.925
+  }
+ ],
+ "inlet/outlet": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.45,
+   "specificity": 1.0,
+   "balanced_acc": 0.725
+  },
+  {
+   "round": 1,
+   "description": "The \"inlet/outlet\" symbol consists of a rectangular box with a pointed, triangular end on one side, resembling a horizontal arrowhead or a tag. The box is white (unfilled) with a thin black outline. A straight horizontal line (the pipe) connects to the flat side of the rectangle. The pointed end faces the direction of flow or the external system.\n\nThere are two main variants:\n1.  **Left-pointing:** The flat side is on the right, and the pointed end is on the left.\n2.  **Right-pointing:** The flat side is on the left, and the pointed end is on the right.\n\nIn some examples, the symbol is positioned next to a thick vertical line (representing a system boundary), with the pipe line crossing this boundary to connect to the box.",
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_acc": 1.0
+  },
+  {
+   "round": 2,
+   "description": "The \"inlet/outlet\" symbol is a white, unfilled rectangular box with a thin black outline and a pointed, triangular end on one side, resembling a horizontal arrowhead. A straight horizontal pipe line connects to the flat side. The pointed end faces the direction of flow or the external system.\n\nThere are two main variants:\n1. **Left-pointing:** Flat side on the right, pointed end on the left.\n2. **Right-pointing:** Flat side on the left, pointed end on the right.\n\nThe box contains text labels identifying the connected system or process (e.g., \"RCS PID 100-2\", \"WPS PID 270-1\"). In many examples, the symbol is positioned next to a thick vertical line representing a system boundary, with the pipe line crossing this boundary to connect to the box.",
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_acc": 1.0
+  },
+  {
+   "round": 3,
+   "description": "The \"inlet/outlet\" symbol is a white, unfilled rectangular box with a thin black outline and a pointed, triangular end on one side, resembling a horizontal arrowhead. A straight horizontal pipe line connects to the flat side. The pointed end faces the direction of flow or the external system.\n\nThere are two main variants:\n1. **Left-pointing:** Flat side on the right, pointed end on the left.\n2. **Right-pointing:** Flat side on the left, pointed end on the right.\n\nThe box contains text labels identifying the connected system or process (e.g., \"MSS PID 240-1\", \"RCS PID 100-1\"). In many examples, the symbol is positioned next to a thick vertical line representing a system boundary, with the pipe line crossing this boundary to connect to the box. Some examples include additional text annotations near the symbol, such as \"SIZE=RWS-116052\" or \"SIZE=WTS\", indicating pipe size or specifications.",
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_acc": 1.0
+  }
+ ],
+ "pump": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.1,
+   "specificity": 0.95,
+   "balanced_acc": 0.525
+  },
+  {
+   "round": 1,
+   "description": "A pump symbol consists of a circle with a thick black line (pipe) entering and exiting opposite sides (either vertical or horizontal). Inside the circle, there are two curved lines (arcs) positioned opposite each other, creating a shape resembling a bowtie or hourglass. The arcs are concave towards the center.\n\nVariants include:\n1.  **Standard:** The two arcs are simple curves.\n2.  **Double-acting:** The arcs are replaced by a vertical zig-zag line.\n3.  **Horizontal:** The pipe and internal arcs are oriented horizontally instead of vertically.\n4.  **With internal detail:** Some variants have a small horizontal line or \"T\" shape inside the circle, intersecting the arcs.\n5.  **With wavy line:** Some variants have a horizontal wavy line inside the circle.\n6.  **With S-curve:** Some variants have a vertical S-curve inside the circle.\n7.  **With solid triangle:** One variant has a solid black triangle at the top of the circle.",
+   "recall": 0.0,
+   "specificity": 1.0,
+   "balanced_acc": 0.5
+  },
+  {
+   "round": 2,
+   "description": "A pump symbol consists of a circle with a thick black line (pipe) entering and exiting opposite sides (either vertical or horizontal). Inside the circle, there are two curved lines (arcs) positioned opposite each other, creating a shape resembling a bowtie or hourglass. The arcs are concave towards the center.\n\nVariants include:\n1. **Standard:** The two arcs are simple curves.\n2. **Double-acting:** The arcs are replaced by a vertical zig-zag line.\n3. **Horizontal:** The pipe and internal arcs are oriented horizontally instead of vertically.\n4. **With internal detail:** Some variants have a small horizontal line or \"T\" shape inside the circle, intersecting the arcs.\n5. **With wavy line:** Some variants have a horizontal wavy line inside the circle.\n6. **With S-curve:** Some variants have a vertical S-curve inside the circle.\n7. **With solid triangle:** One variant has a solid black triangle at the top of the circle.\n8. **With vertical line:** A straight vertical line connects the two arcs.\n9. **With horizontal line:** A straight horizontal line connects the two arcs.\n10. **With double wavy line:** Two parallel horizontal wavy lines are inside the circle.",
+   "recall": 0.0,
+   "specificity": 1.0,
+   "balanced_acc": 0.5
+  },
+  {
+   "round": 3,
+   "description": "A pump symbol consists of a circle with a thick black line (pipe) entering and exiting opposite sides (either vertical or horizontal). Inside the circle, there are two curved lines (arcs) positioned opposite each other, creating a shape resembling a bowtie or hourglass. The arcs are concave towards the center.\n\nVariants include:\n1. **Standard:** The two arcs are simple curves.\n2. **Double-acting:** The arcs are replaced by a vertical zig-zag line.\n3. **Horizontal:** The pipe and internal arcs are oriented horizontally instead of vertically.\n4. **With internal detail:** Some variants have a small horizontal line or \"T\" shape inside the circle, intersecting the arcs.\n5. **With wavy line:** Some variants have a horizontal wavy line inside the circle.\n6. **With S-curve:** Some variants have a vertical S-curve inside the circle.\n7. **With solid triangle:** One variant has a solid black triangle at the top of the circle.\n8. **With vertical line:** A straight vertical line connects the two arcs.\n9. **With horizontal line:** A straight horizontal line connects the two arcs.\n10. **With double wavy line:** Two parallel horizontal wavy lines are inside the circle.\n11. **With inner circle:** A smaller circle is centered inside the main circle.\n12. **With double circle:** Two smaller circles are stacked vertically inside the main circle.\n13. **With sunburst:** A small circle with radiating lines is centered inside the main circle.\n14. **With diagonal lines:** Diagonal lines connect the arcs to the circle's edge.",
+   "recall": 0.0,
+   "specificity": 1.0,
+   "balanced_acc": 0.5
+  }
+ ],
+ "tank": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.6,
+   "specificity": 1.0,
+   "balanced_acc": 0.8
+  },
+  {
+   "round": 1,
+   "description": "A \"tank\" symbol in these P&ID drawings appears in several variants:\n\n1.  **Vertical Cylinder:** A tall, upright rectangle with rounded top and bottom ends.\n2.  **Horizontal Cylinder:** A wide, horizontal rectangle with rounded left and right ends.\n3.  **Rectangular Box:** A simple, sharp-cornered rectangle, sometimes with a pointed or angled top.\n4.  **Circular:** A perfect circle, representing a spherical or cylindrical tank viewed from the end.\n5.  **Specialized Shapes:** Some tanks have specific features like a small protruding \"neck\" or dome on top, or a pointed bottom.\n\nAll variants are typically connected to the process flow by straight lines (pipes) entering or exiting the main body. Some include internal lines or patterns (like dots or dashes) to indicate contents or levels.",
+   "recall": 1.0,
+   "specificity": 0.85,
+   "balanced_acc": 0.925
+  },
+  {
+   "round": 2,
+   "description": "A \"tank\" symbol in these P&ID drawings appears in several variants:\n\n1. **Vertical Cylinder:** A tall, upright rectangle with rounded top and bottom ends.\n2. **Horizontal Cylinder:** A wide, horizontal rectangle with rounded left and right ends.\n3. **Rectangular Box:** A simple, sharp-cornered rectangle, sometimes with a pointed or angled top.\n4. **Circular:** A perfect circle, representing a spherical or cylindrical tank viewed from the end.\n5. **Specialized Shapes:** Some tanks have specific features like a small protruding \"neck\" or dome on top, a pointed bottom, or a small side protrusion.\n\nAll variants are typically connected to the process flow by straight lines (pipes) entering or exiting the main body. Some include internal lines or patterns (like dots, dashes, or an \"X\" cross) to indicate contents, levels, or internal structure.",
+   "recall": 1.0,
+   "specificity": 0.9,
+   "balanced_acc": 0.95
+  },
+  {
+   "round": 3,
+   "description": "A \"tank\" symbol in these P&ID drawings appears in several variants:\n\n1. **Vertical Cylinder:** A tall, upright rectangle with rounded top and bottom ends.\n2. **Horizontal Cylinder:** A wide, horizontal rectangle with rounded left and right ends.\n3. **Rectangular Box:** A simple, sharp-cornered rectangle, sometimes with a pointed or angled top.\n4. **Circular:** A perfect circle or oval, representing a spherical or cylindrical tank viewed from the end.\n5. **Specialized Shapes:** Some tanks have specific features like a small protruding \"neck\" or dome on top, a pointed bottom, or a small side protrusion.\n\nAll variants are typically connected to the process flow by straight lines (pipes) entering or exiting the main body. Some include internal lines or patterns (like dots, dashes, or an \"X\" cross) to indicate contents, levels, or internal structure. Some tanks are drawn with dashed outlines to indicate hidden or reference status, and some have small legs or supports at the base.",
+   "recall": 1.0,
+   "specificity": 0.95,
+   "balanced_acc": 0.975
+  }
+ ]
+}

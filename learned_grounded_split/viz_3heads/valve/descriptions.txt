@@ -1,0 +1,5 @@
+A (rodada 0):
+Valve symbols are typically a vertical line (pipe) with a horizontal bar or shape crossing it. Common forms: a diamond or hourglass shape (e.g., #1, #2, #6, #8, #12, #16), a triangle with a line (e.g., #3, #4, #7), or a circle with a line (e.g., #9, #10, #11, #13, #14, #15). Some have a solid fill (e.g., #4, #7, #11, #13, #14, #15), others are outlined. A few show a small circle or dot (e.g., #9, #12, #15) or a diagonal line (e.g., #12, #15). Proportions vary, but the crossing element is usually centered and symmetric. Variants include: diamond, hourglass, triangle, circle, and combinations with dots or lines.
+
+B (best):
+A valve symbol is a horizontal line crossed by a centered, symmetric shape touching it at two points. Shapes include diamond, hourglass, triangle, circle, or circle with dot—solid black fill, thin outline. Variants: shapes may have diagonal lines or small circles. Some shapes are filled solid black, others outlined. All are symmetric, centered, and touch the pipe at two points. No arrows, no other symbols. Proportions vary, but the crossing element is always symmetric and centered.

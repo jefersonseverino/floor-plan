@@ -1,0 +1,19 @@
+A (rodada 0):
+An instrumentation symbol consists of a central shape containing text, with straight lines extending from its perimeter. The central shape is either a circle or a square.
+
+There are three main variants:
+1. **Circle Variant:** A simple circle. A horizontal line divides the circle into two halves.
+2. **Square Variant:** A square with a circle inscribed inside it. The circle touches the midpoints of the square's sides. A horizontal line also divides the inner circle into two halves.
+3. **Plain Square Variant:** A simple square with no inscribed circle and no internal dividing line.
+
+In all variants, the lines connecting to the symbol are straight and perpendicular to the shape's edge. The lines and shapes are black outlines with no fill. The proportions are roughly square or circular, with the text occupying the top and bottom halves of the central shape (or the center for the plain square).
+
+B (best):
+An instrumentation symbol consists of a central shape containing text, with straight lines extending from its perimeter. The central shape is either a circle or a square.
+
+There are three main variants:
+1. **Circle Variant:** A simple circle. A horizontal line divides the circle into two halves.
+2. **Square Variant:** A square with a circle inscribed inside it. The circle touches the midpoints of the square's sides. A horizontal line also divides the inner circle into two halves.
+3. **Plain Square Variant:** A simple square with no inscribed circle and no internal dividing line.
+
+In all variants, the lines connecting to the symbol are straight and perpendicular to the shape's edge. The lines and shapes are black outlines with no fill. The proportions are roughly square or circular, with the text occupying the top and bottom halves of the central shape (or the center for the plain square).

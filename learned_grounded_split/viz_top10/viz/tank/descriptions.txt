@@ -1,0 +1,5 @@
+A (rodada 0):
+Tank symbols vary: vertical cylinders (1, 16) with horizontal lines for liquid level; horizontal cylinders (2, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15) with or without internal lines; rectangular tanks (5, 9, 10, 11, 12, 15); and tanks with protrusions or flanges (3, 7, 11, 12, 14). Some show internal baffles (2, 6), liquid fill (1, 16), or dashed outlines (15). Proportions vary: tall vs. wide, with or without inlet/outlet lines. All are simplified 2D representations with clean lines, no shading or text.
+
+B (best):
+Vertical cylinder with rounded top/bottom, horizontal inlet/outlet lines. Horizontal cylinder with rounded ends, may have internal lines, baffles, or fill patterns. Rectangular tank with straight sides. Tanks with protrusions or flanges. Dashed outlines indicate hidden or partial views. All symbols are 2D, outlined in clean black lines, hollow, no shading or text. Proportions vary: tall, wide, or with inlet/outlet lines. Symbols touch pipes at connection points.

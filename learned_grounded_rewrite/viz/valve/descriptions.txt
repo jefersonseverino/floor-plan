@@ -1,0 +1,27 @@
+A (rodada 0):
+A valve symbol consists of two triangles with their apexes touching at a central point, forming an hourglass or bowtie shape. The triangles are connected by a straight line (the pipe) passing through the center. Variants include:
+1. **Standard:** Two hollow triangles touching at the tips.
+2. **Filled:** Two solid black triangles touching at the tips.
+3. **Mixed Fill:** One solid triangle and one hollow triangle.
+4. **With Center Mark:** A small solid circle, dot, or hollow circle at the intersection of the triangles.
+5. **With Diagonal Line:** A single diagonal line crossing the center of the triangles.
+6. **With Side Loop:** A curved or angular line extending from the side of the lower triangle.
+7. **With Top Actuator:** A small circle or semi-circle attached to the top center of the symbol.
+8. **With Flanges:** Short horizontal lines perpendicular to the pipe line at the base of each triangle.
+9. **With Enclosure:** A large circle or oval surrounding the central intersection point.
+10. **With Arrow:** A directional arrow positioned above or below the symbol.
+11. **With Cross:** An 'X' shape formed by diagonal lines inside the triangles.
+
+B (best):
+A valve symbol consists of two triangles with their apexes touching at a central point, forming an hourglass or bowtie shape. The triangles are connected by a straight line (the pipe) passing through the center. Variants include:
+1. **Standard:** Two hollow triangles touching at the tips.
+2. **Filled:** Two solid black triangles touching at the tips.
+3. **Mixed Fill:** One solid triangle and one hollow triangle.
+4. **With Center Mark:** A small solid circle, dot, or hollow circle at the intersection of the triangles.
+5. **With Diagonal Line:** A single diagonal line crossing the center of the triangles.
+6. **With Side Loop:** A curved or angular line extending from the side of the lower triangle.
+7. **With Top Actuator:** A small circle or semi-circle attached to the top center of the symbol.
+8. **With Flanges:** Short horizontal lines perpendicular to the pipe line at the base of each triangle.
+9. **With Enclosure:** A large circle or oval surrounding the central intersection point.
+10. **With Arrow:** A directional arrow positioned above or below the symbol.
+11. **With Cross:** An 'X' shape formed by diagonal lines inside the triangles.

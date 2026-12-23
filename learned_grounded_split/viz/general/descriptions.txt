@@ -1,0 +1,23 @@
+A (rodada 0):
+The "general" class contains several distinct variants:
+
+1.  **Trapezoid:** A solid black, right-facing trapezoid (wider on the right) with horizontal lines entering and exiting the sides.
+2.  **Vertical Bars:** Two parallel vertical lines, sometimes with a horizontal line connecting them to a pipe.
+3.  **Horizontal Bars:** Two or three parallel horizontal lines, often with a vertical line connecting them to a pipe.
+4.  **Double Circle:** A circle with a smaller concentric circle inside, connected to a horizontal line.
+5.  **Pentagon:** A house-shaped pentagon with a horizontal line on the right and a dashed line on the left.
+6.  **Rectangle with Zigzag:** A vertical rectangle containing a zigzag line, connected to horizontal lines.
+7.  **Cylinder:** A horizontal cylinder shape with a dashed line through the center.
+8.  **Complex Assembly:** A combination of a small circle, vertical line, and parallel bars.
+
+B (best):
+The "general" class contains several distinct variants:
+
+1.  **Trapezoid:** A solid black, right-facing trapezoid (wider on the right) with horizontal lines entering and exiting the sides.
+2.  **Vertical Bars:** Two parallel vertical lines, sometimes with a horizontal line connecting them to a pipe.
+3.  **Horizontal Bars:** Two or three parallel horizontal lines, often with a vertical line connecting them to a pipe.
+4.  **Double Circle:** A circle with a smaller concentric circle inside, connected to a horizontal line.
+5.  **Pentagon:** A house-shaped pentagon with a horizontal line on the right and a dashed line on the left.
+6.  **Rectangle with Zigzag:** A vertical rectangle containing a zigzag line, connected to horizontal lines.
+7.  **Cylinder:** A horizontal cylinder shape with a dashed line through the center.
+8.  **Complex Assembly:** A combination of a small circle, vertical line, and parallel bars.

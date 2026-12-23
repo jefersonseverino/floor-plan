@@ -1,0 +1,17 @@
+A (rodada 0):
+Instrumentation symbols appear in three main variants:
+
+1. **Circle:** An unfilled circle with a thin black outline. A single straight tag line passes through the center, either vertically or horizontally.
+2. **Circle-in-Square:** A circle enclosed within a square box of the same size. The tag line passes through both shapes.
+3. **Square:** An unfilled square with a thin black outline. A single straight tag line passes through the center.
+
+All shapes are unfilled (white interior) with thin black outlines. Tag lines are thin, solid black lines extending beyond the shape's perimeter. The interior contains text, typically a three-letter tag code and a number, separated by a horizontal line. However, some symbols (like "STA") contain only a three-letter code without a number or dividing line.
+
+B (best):
+Instrumentation symbols appear in three main variants:
+
+1. **Circle:** An unfilled circle with a thin black outline. A single straight tag line passes through the center, either vertically or horizontally.
+2. **Circle-in-Square:** A circle enclosed within a square box of the same size. The tag line passes through both shapes.
+3. **Square:** An unfilled square with a thin black outline. A single straight tag line passes through the center.
+
+All shapes are unfilled (white interior) with thin black outlines. Tag lines are thin, solid black lines extending beyond the shape's perimeter. The interior contains text, typically a three-letter tag code and a number, separated by a horizontal line. However, some symbols (like "STA") contain only a three-letter code without a number or dividing line.

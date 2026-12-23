@@ -1,0 +1,11 @@
+class,instances,images,median_side_px,median_side_pct_of_plan
+connector,127329,762,8.0,0.112
+crossing,69282,762,8.0,0.112
+valve,29149,738,83.0,1.158
+general,21640,762,97.0,1.353
+instrumentation,12329,512,115.0,1.618
+arrow,2167,547,55.0,0.767
+background,1548,512,4562.0,63.644
+tank,721,252,213.0,3.071
+pump,437,208,102.0,1.457
+inlet/outlet,96,12,199.8,7.155

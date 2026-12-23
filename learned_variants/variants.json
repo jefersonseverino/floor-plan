@@ -1,0 +1,66 @@
+{
+ "general": [
+  {
+   "name": "Vertical parallel lines",
+   "description": "Two vertical parallel lines of equal length, with a horizontal line crossing both at their midpoint."
+  },
+  {
+   "name": "Vertical parallel lines, right stub",
+   "description": "Two vertical parallel lines of equal length, with a horizontal line extending only from the right line."
+  },
+  {
+   "name": "Vertical trapezoid",
+   "description": "A trapezoid oriented vertically (narrow top, wide bottom) with vertical lines entering the top and bottom midpoints."
+  },
+  {
+   "name": "Horizontal double line with circle pair",
+   "description": "A horizontal double line (two parallel lines) with a vertical line crossing it, ending in a filled circle next to an open circle."
+  },
+  {
+   "name": "Vertical line with two horizontal bars",
+   "description": "A vertical line with two horizontal bars crossing it, the upper bar being shorter than the lower bar."
+  },
+  {
+   "name": "Horizontal trapezoid",
+   "description": "A trapezoid oriented horizontally (narrow left, wide right) with horizontal lines entering the left and right midpoints."
+  },
+  {
+   "name": "Horizontal line with triangle",
+   "description": "A horizontal line with a triangle (pointing left) attached, the line passing through the triangle's base."
+  },
+  {
+   "name": "Vertical rectangle with zigzag",
+   "description": "A vertical rectangle containing a zigzag line, with a horizontal line passing through the rectangle's center."
+  }
+ ],
+ "arrow": [
+  {
+   "name": "Horizontal Right Arrow",
+   "description": "A solid black triangle pointing right, centered on a horizontal line."
+  },
+  {
+   "name": "Vertical Down Arrow",
+   "description": "A solid black triangle pointing down, centered on a vertical line."
+  },
+  {
+   "name": "Vertical Up Arrow",
+   "description": "A solid black triangle pointing up, centered on a vertical line."
+  },
+  {
+   "name": "Horizontal Left Arrow",
+   "description": "A solid black triangle pointing left, centered on a horizontal line."
+  },
+  {
+   "name": "T-Shape Up Arrow",
+   "description": "A solid black triangle pointing up, with its base touching a horizontal line."
+  },
+  {
+   "name": "T-Shape Down Arrow",
+   "description": "A solid black triangle pointing down, with its base touching a horizontal line."
+  },
+  {
+   "name": "Diagonal Arrow",
+   "description": "A solid black triangle pointing diagonally, attached to a diagonal line."
+  }
+ ]
+}

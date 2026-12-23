@@ -1,0 +1,23 @@
+A (rodada 0):
+The "arrow" symbol consists of a solid black, filled triangle (arrowhead) attached to a straight line (shaft). The triangle's base is perpendicular to the shaft, and its apex points in the direction of flow. The shaft is a solid black line of uniform thickness, typically equal to or slightly thinner than the triangle's base width.
+
+Variants include:
+1. **Straight Arrow:** A simple triangle with a straight shaft extending from its base.
+2. **Elbow Arrow:** A triangle with a shaft that bends at an angle (e.g., 90 or 45 degrees).
+3. **Check Valve:** A triangle with a vertical line (bar) across its base, perpendicular to the shaft.
+4. **Directional Arrow:** A triangle with a shaft extending from its apex, pointing in the opposite direction of the triangle's point.
+5. **T-Shape Arrow:** A triangle with a shaft extending from its base, perpendicular to the triangle's base, forming a T-shape.
+6. **Dashed Shaft Arrow:** A triangle with a dashed line shaft extending from its base.
+7. **Branching Arrow:** A triangle with a shaft that branches into multiple lines.
+
+B (best):
+The "arrow" symbol consists of a solid black, filled triangle (arrowhead) attached to a straight line (shaft). The triangle's base is perpendicular to the shaft, and its apex points in the direction of flow. The shaft is a solid black line of uniform thickness, typically equal to or slightly thinner than the triangle's base width.
+
+Variants include:
+1. **Straight Arrow:** A simple triangle with a straight shaft extending from its base.
+2. **Elbow Arrow:** A triangle with a shaft that bends at an angle (e.g., 90 or 45 degrees).
+3. **Check Valve:** A triangle with a vertical line (bar) across its base, perpendicular to the shaft.
+4. **Directional Arrow:** A triangle with a shaft extending from its apex, pointing in the opposite direction of the triangle's point.
+5. **T-Shape Arrow:** A triangle with a shaft extending from its base, perpendicular to the triangle's base, forming a T-shape.
+6. **Dashed Shaft Arrow:** A triangle with a dashed line shaft extending from its base.
+7. **Branching Arrow:** A triangle with a shaft that branches into multiple lines.

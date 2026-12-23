@@ -1,0 +1,5 @@
+A (rodada 0):
+Tank symbols are typically cylindrical or rectangular vessels with inlet/outlet lines. Common variants: vertical cylinder (1, 5, 13, 15), horizontal cylinder (3, 14, 15), rectangle (14), circle (6, 13), or irregular shapes (16). Some show internal baffles (crosshatch), level indicators (dashed lines or Z), or agitators (Z with arrow). Fills are usually none or crosshatched. Proportions vary: vertical tanks often taller than wide; horizontal tanks longer than tall. Dashed lines indicate hidden or partial views. All have at least one inlet/outlet line attached.
+
+B (best):
+Cylindrical or rectangular tanks with at least one inlet/outlet line. Vertical cylinders: tall, rounded ends. Horizontal cylinders: long, rounded ends. Rectangles: straight sides. Circles: round. Irregular: varied shapes. Crosshatch fill: internal baffles. Dashed lines: level indicators or hidden parts. Solid lines: agitators (Z with arrow). Dotted lines: partial views. All symbols sit on a pipe or line, connected by a single line. Proportions: vertical tanks taller than wide; horizontal tanks longer than tall.

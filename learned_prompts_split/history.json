@@ -1,0 +1,92 @@
+{
+ "valve": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.9,
+   "specificity": 0.95,
+   "balanced_acc": 0.925
+  },
+  {
+   "round": 1,
+   "description": "Valve symbols in these P&ID drawings appear in several variants:\n\n1. **Bowtie (Gate/Check):** Two triangles meeting at their apexes, forming an hourglass shape. Outlines are either hollow (white) or solid black.\n2. **Butterfly:** A solid black circle centered on a horizontal line, often with short vertical bars on either side.\n3. **Ball:** A solid black circle centered on a horizontal line, with vertical bars on either side.\n4. **Globe:** Two triangles meeting at their apexes, with a circle drawn over the center intersection.\n5. **Diaphragm:** A bowtie shape with a curved line (arc) above the center, connected by a vertical stem.\n6. **Check:** A bowtie shape with a vertical line and a small semicircle attached to the side.\n7. **Butterfly (Solid):** A solid black bowtie shape.\n8. **Butterfly (Hollow with center):** A hollow bowtie shape with a small circle in the center.",
+   "recall": 0.95,
+   "specificity": 0.8,
+   "balanced_acc": 0.875
+  },
+  {
+   "round": 2,
+   "description": "Valve symbols in these P&ID drawings appear in several variants:\n\n1. **Bowtie (Gate/Check):** Two triangles meeting at their apexes, forming an hourglass shape. Outlines are either hollow (white) or solid black.\n2. **Butterfly:** A solid black circle centered on a horizontal line, often with short vertical bars on either side.\n3. **Ball:** A solid black circle centered on a horizontal line, with vertical bars on either side.\n4. **Globe:** Two triangles meeting at their apexes, with a circle drawn over the center intersection.\n5. **Diaphragm:** A bowtie shape with a curved line (arc) above the center, connected by a vertical stem.\n6. **Check:** A bowtie shape with a vertical line and a small semicircle attached to the side.\n7. **Butterfly (Solid):** A solid black bowtie shape.\n8. **Butterfly (Hollow with center):** A hollow bowtie shape with a small circle in the center.\n9. **Crossed Globe:** A hollow bowtie with a circle at the center containing an 'X' cross.\n10. **Actuated:** A hollow bowtie with a vertical stem extending from the center, topped by a small circle or actuator symbol.\n11. **Hollow Butterfly:** A hollow bowtie shape with a hollow circle in the center.",
+   "recall": 0.9,
+   "specificity": 0.95,
+   "balanced_acc": 0.925
+  },
+  {
+   "round": 3,
+   "description": "Valve symbols in these P&ID drawings appear in several variants:\n\n1. **Bowtie (Gate/Check):** Two triangles meeting at their apexes, forming an hourglass shape. Outlines are either hollow (white) or solid black.\n2. **Butterfly:** A solid black circle centered on a horizontal line, often with short vertical bars on either side.\n3. **Ball:** A solid black circle centered on a horizontal line, with vertical bars on either side.\n4. **Globe:** Two triangles meeting at their apexes, with a circle drawn over the center intersection.\n5. **Diaphragm:** A bowtie shape with a curved line (arc) above the center, connected by a vertical stem.\n6. **Check:** A bowtie shape with a vertical line and a small semicircle attached to the side.\n7. **Butterfly (Solid):** A solid black bowtie shape.\n8. **Butterfly (Hollow with center):** A hollow bowtie shape with a small circle in the center.\n9. **Crossed Globe:** A hollow bowtie with a circle at the center containing an 'X' cross.\n10. **Actuated:** A hollow bowtie with a vertical stem extending from the center, topped by a small circle or actuator symbol.\n11. **Hollow Butterfly:** A hollow bowtie shape with a hollow circle in the center.\n12. **Crossed Bowtie:** A hollow bowtie shape with an 'X' drawn across the center.\n13. **Arc-Topped Bowtie:** A hollow bowtie with a curved arc line above the center.\n14. **Solid Circle with Stem:** A solid black circle with a vertical stem extending from the top.\n15. **Bowtie with Side Arc:** A hollow bowtie with a curved arc on one side.\n16. **Bowtie with Top Triangle:** A hollow bowtie with a small solid triangle above the center.",
+   "recall": 0.95,
+   "specificity": 0.75,
+   "balanced_acc": 0.85
+  }
+ ],
+ "instrumentation": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.95,
+   "specificity": 0.6,
+   "balanced_acc": 0.7749999999999999
+  },
+  {
+   "round": 1,
+   "description": "There are three main variants of the instrumentation symbol:\n\n1.  **Circle:** A simple, unfilled circle with a thin black outline. A single straight line (the tag line) passes through the center, either vertically or horizontally.\n2.  **Circle-in-Square:** A circle identical to the first variant, but enclosed within a square box of the same size. The tag line passes through both the circle and the square.\n3.  **Square:** A simple, unfilled square with a thin black outline. A single straight line passes through the center, either vertically or horizontally.\n\nAll shapes are unfilled (white interior) with thin black outlines. The tag lines are thin, solid black lines that extend beyond the perimeter of the shape.",
+   "recall": 0.9,
+   "specificity": 0.8,
+   "balanced_acc": 0.8500000000000001
+  },
+  {
+   "round": 2,
+   "description": "There are three main variants of the instrumentation symbol:\n\n1. **Circle:** A simple, unfilled circle with a thin black outline. A single straight line (the tag line) passes through the center, either vertically or horizontally.\n2. **Circle-in-Square:** A circle identical to the first variant, but enclosed within a square box of the same size. The tag line passes through both the circle and the square.\n3. **Square:** A simple, unfilled square with a thin black outline. A single straight line passes through the center, either vertically or horizontally.\n\nAll shapes are unfilled (white interior) with thin black outlines. The tag lines are thin, solid black lines that extend beyond the perimeter of the shape. The interior of the shapes contains text, typically a three-letter tag code and a number, separated by a horizontal line.",
+   "recall": 1.0,
+   "specificity": 0.8,
+   "balanced_acc": 0.9
+  },
+  {
+   "round": 3,
+   "description": "Instrumentation symbols appear in three main variants:\n\n1. **Circle:** An unfilled circle with a thin black outline. A single straight tag line passes through the center, either vertically or horizontally.\n2. **Circle-in-Square:** A circle enclosed within a square box of the same size. The tag line passes through both shapes.\n3. **Square:** An unfilled square with a thin black outline. A single straight tag line passes through the center.\n\nAll shapes are unfilled (white interior) with thin black outlines. Tag lines are thin, solid black lines extending beyond the shape's perimeter. The interior contains text, typically a three-letter tag code and a number, separated by a horizontal line. However, some symbols (like \"STA\") contain only a three-letter code without a number or dividing line.",
+   "recall": 0.95,
+   "specificity": 0.95,
+   "balanced_acc": 0.95
+  }
+ ],
+ "general": [
+  {
+   "round": 0,
+   "description": null,
+   "recall": 0.0,
+   "specificity": 1.0,
+   "balanced_acc": 0.5
+  },
+  {
+   "round": 1,
+   "description": "The \"general\" class contains several distinct variants:\n\n1.  **Trapezoid:** A solid black, right-facing trapezoid (wider on the right) with horizontal lines entering and exiting the sides.\n2.  **Vertical Bars:** Two parallel vertical lines, sometimes with a horizontal line connecting them to a pipe.\n3.  **Horizontal Bars:** Two or three parallel horizontal lines, often with a vertical line connecting them to a pipe.\n4.  **Double Circle:** A circle with a smaller concentric circle inside, connected to a horizontal line.\n5.  **Pentagon:** A house-shaped pentagon with a horizontal line on the right and a dashed line on the left.\n6.  **Rectangle with Zigzag:** A vertical rectangle containing a zigzag line, connected to horizontal lines.\n7.  **Cylinder:** A horizontal cylinder shape with a dashed line through the center.\n8.  **Complex Assembly:** A combination of a small circle, vertical line, and parallel bars.",
+   "recall": 0.95,
+   "specificity": 0.8,
+   "balanced_acc": 0.875
+  },
+  {
+   "round": 2,
+   "description": "The \"general\" class contains several distinct variants:\n\n1. **Trapezoid:** A solid black, right-facing trapezoid (wider on the right) with horizontal lines entering and exiting the sides.\n2. **Vertical Bars:** Two parallel vertical lines, sometimes with a horizontal line connecting them to a pipe.\n3. **Horizontal Bars:** Two or three parallel horizontal lines, often with a vertical line connecting them to a pipe.\n4. **Double Circle:** A circle with a smaller concentric circle inside, connected to a horizontal line.\n5. **Pentagon:** A house-shaped pentagon with a horizontal line on the right and a dashed line on the left.\n6. **Rectangle with Zigzag:** A vertical rectangle containing a zigzag line, connected to horizontal lines.\n7. **Cylinder:** A horizontal cylinder shape with a dashed line through the center.\n8. **Complex Assembly:** A combination of a small circle, vertical line, and parallel bars.\n9. **Triangle:** A solid black triangle pointing up or down, connected to vertical lines.\n10. **Circle with Bar:** A single circle connected to a vertical or horizontal line.",
+   "recall": 0.85,
+   "specificity": 0.65,
+   "balanced_acc": 0.75
+  },
+  {
+   "round": 3,
+   "description": "The \"general\" class contains several distinct variants:\n\n1. **Trapezoid:** A solid black, right-facing trapezoid (wider on the right) with horizontal lines entering and exiting the sides.\n2. **Vertical Bars:** Two parallel vertical lines, sometimes with a horizontal line connecting them to a pipe.\n3. **Horizontal Bars:** Two or three parallel horizontal lines, often with a vertical line connecting them to a pipe.\n4. **Double Circle:** A circle with a smaller concentric circle inside, connected to a horizontal line.\n5. **Pentagon:** A house-shaped pentagon with a horizontal line on the right and a dashed line on the left.\n6. **Rectangle with Zigzag:** A vertical rectangle containing a zigzag line, connected to horizontal lines.\n7. **Cylinder:** A horizontal cylinder shape with a dashed line through the center.\n8. **Complex Assembly:** A combination of a small circle, vertical line, and parallel bars.\n9. **Triangle:** A solid black triangle pointing up or down, connected to vertical lines.\n10. **Circle with Bar:** A single circle connected to a vertical or horizontal line.\n11. **Filled/Unfilled Pair:** A solid black circle and an open circle connected in series to parallel bars.\n12. **Grid Rectangle:** A horizontal rectangle divided into a grid pattern, connected to horizontal lines.\n13. **Crossed Rectangle:** A horizontal rectangle containing an X or cross-hatch pattern, connected to horizontal lines.",
+   "recall": 0.95,
+   "specificity": 0.7,
+   "balanced_acc": 0.825
+  }
+ ]
+}
